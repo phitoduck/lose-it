@@ -1,3 +1,21 @@
+> [!CAUTION]
+> **Archived — read only.** Lose It! shut down its web app (the web diary at loseit.com), and this project depended on it entirely. The SDK and CLI worked by calling the web app's private GWT-RPC endpoints, so they no longer work. This repository is archived and read only; no fixes will be made.
+
+<p align="center">
+  <img src="docs/loseit-web-app-shutdown.png" alt="Lose It! notice: Tracking on the web has ended" width="640"/>
+  <br/>
+  <em>The notice loseit.com shows in place of the web diary (December 2026).</em>
+</p>
+
+### Alternatives
+
+- [mlops-club/tracker-agent-hackathon](https://github.com/mlops-club/tracker-agent-hackathon) (private) — nutrition logging for people and AI agents: a FastAPI backend, a web app, and the `unilogger` CLI, backed by a food catalog built from Open Food Facts and USDA FoodData Central.
+- [Open Food Facts](https://world.openfoodfacts.org) — open food database with a free API, including barcode lookups.
+- [USDA FoodData Central](https://fdc.nal.usda.gov) — public-domain nutrient database with a free API.
+- Agent-driven web fetch — let an agent (for example Claude Code) look up nutrition facts from brand and restaurant pages with web search and fetch, and write entries to a log you own.
+
+---
+
 <h1 align="center">loseit</h1>
 
 <p align="center">Unofficial Python SDK + CLI for <a href="https://www.loseit.com/"><b>Lose It!</b></a> — log meals, query your diary, and delete entries from the command line.</p>
